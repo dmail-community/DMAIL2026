@@ -7,19 +7,21 @@ order: 5
 
 # **Preliminary Workshop Schedule**
 
-The workshop is planned as an 8-hour event including a lunch break. Speaker names and final session details are TBA.
+**Date:** Monday, December 14, 2026  
+**Time:** 13:30–16:30 (local time, MST)  
+**Room:** Laveen A  
+**Format:** Hybrid (in person and online)
 
-| Time | Content |
-| --- | --- |
-| 10 min | Introduction |
-| 50 mins | Opening keynote including Q&A (TBD) |
-| 90 mins | Four 20-25 minute presentations including Q&A |
-| 30 mins | Coffee break |
-| 90 mins | Four 20-25 minute presentations including Q&A |
-| 60 mins | Lunch break |
-| 50 mins | Second keynote including Q&A (TBD) |
-| 90 mins | Five 15-20 minute presentations including Q&A |
-| 10 mins | Closing remarks |
+The workshop is a quarter-day afternoon session (180 minutes). Speaker names and final session details are TBA.
+
+| Time | Duration | Content |
+| --- | --- | --- |
+| 13:30–13:35 | 5 mins | Introduction |
+| 13:35–14:15 | 40 mins | Keynote including Q&A (TBD) |
+| 14:15–15:15 | 60 mins | Paper Session 1: three 20-minute presentations including Q&A |
+| 15:15–15:30 | 15 mins | Coffee break |
+| 15:30–16:25 | 55 mins | Paper Session 2: three 18-minute presentations including Q&A |
+| 16:25–16:30 | 5 mins | Closing remarks |
 
 <!--
 # **Preliminary Invited Speakers**
